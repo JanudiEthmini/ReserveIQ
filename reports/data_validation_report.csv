@@ -1,0 +1,22 @@
+Validation_Check,Issues_Found,Status
+Claims missing values,0,PASS
+Premium missing values,0,PASS
+Duplicate claims records,0,PASS
+Duplicate premium records,0,PASS
+Negative claim amounts,0,PASS
+Non-finite claim amounts,0,PASS
+Invalid earned premiums,0,PASS
+Invalid expected loss ratios,0,PASS
+Invalid accident years,0,PASS
+Invalid development years,0,PASS
+Invalid development months,0,PASS
+Incorrect calendar years,0,PASS
+Future development records,0,PASS
+Reported claims below paid claims,0,PASS
+Incorrect case reserves,0,PASS
+Incorrect cumulative paid claims,0,PASS
+Incorrect cumulative reported claims,0,PASS
+Missing development records,0,PASS
+Unexpected development records,0,PASS
+Missing premium records,0,PASS
+Unexpected premium records,0,PASS
